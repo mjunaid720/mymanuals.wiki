@@ -1,0 +1,1 @@
+show categories and view their products
