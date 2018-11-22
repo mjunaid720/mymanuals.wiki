@@ -1,0 +1,1 @@
+categories only created by super admin from console. no need to implement the ui.
