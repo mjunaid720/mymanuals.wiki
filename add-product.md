@@ -1,1 +1,1 @@
-show categories and view their products
+show categories and view their products without pagging
